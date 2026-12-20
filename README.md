@@ -1,0 +1,17 @@
+# amrherz
+
+نسخة مجمّعة من 7 مستودعات رسمية من [Anthropic](https://github.com/anthropics)، كل واحد في مجلد خاص جوه `anthropics/`.
+الملفات منسوخة كما هي (بدون تاريخ الـ commits)، وكل مستودع محتفظ برخصته الأصلية (Apache-2.0 أو MIT).
+
+| # | المجلد | المصدر | الفكرة | النسخة (commit) |
+|---|--------|--------|--------|-----------------|
+| 01 | [claude-code-playground](anthropics/claude-code-playground) | [anthropics/claude-code-playground](https://github.com/anthropics/claude-code-playground) | إعدادات وأمثلة Claude Code من فريق DevRel | `569c528` |
+| 02 | [skills](anthropics/skills) | [anthropics/skills](https://github.com/anthropics/skills) | Skills: تعليمات وسكربتات جاهزة لمهام متخصصة | `c82f95b` |
+| 03 | [claude-plugins-official](anthropics/claude-plugins-official) | [anthropics/claude-plugins-official](https://github.com/anthropics/claude-plugins-official) | دليل الإضافات الرسمية لـ Claude Code | `c9308d8` |
+| 04 | [launch-your-agent](anthropics/launch-your-agent) | [anthropics/launch-your-agent](https://github.com/anthropics/launch-your-agent) | مساعد لبناء Agent أولي واختباره | `d5d0ffb` |
+| 05 | [knowledge-work-plugins](anthropics/knowledge-work-plugins) | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | إضافات لوظائف المبيعات والتسويق والقانون والمالية وغيرها | `cda82fc` |
+| 06 | [claude-quickstarts](anthropics/claude-quickstarts) | [anthropics/claude-quickstarts](https://github.com/anthropics/claude-quickstarts) | مشاريع جاهزة لـ Claude API | `9089c6a` |
+| 07 | [prompt-eng-interactive-tutorial](anthropics/prompt-eng-interactive-tutorial) | [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | دورة تفاعلية في هندسة الأوامر | `0d27754` |
+
+> ملاحظة: بعضها يحتاج Claude Code أو مفتاح Claude API (استخدام مدفوع).
+> النسخ دي ثابتة ومش بتتحدث لوحدها؛ لأحدث نسخة ارجع للمستودع الأصلي.
