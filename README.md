@@ -20,3 +20,4 @@
 
 - **Skills:** كل الـ 19 مهارة من `anthropics/skills` منسوخة في `.claude/skills/`، وClaude Code بيحمّلها لوحده في أي جلسة على المستودع ده.
 - **Plugins:** `.claude/settings.json` بيسجّل 3 متاجر إضافات: `claude-plugins-official` و`knowledge-work-plugins` و`anthropic-agent-skills`. لتركيب إضافة: `/plugin install <اسم-الإضافة>@<اسم-المتجر>`.
+- **knowledge-work-plugins مفعّلة:** الـ 17 إضافة اللي Anthropic عاملاها (productivity، enterprise-search، cowork-plugin-management، sales، finance، data، legal، marketing، customer-support، product-management، bio-research، engineering، human-resources، design، operations، small-business، pdf-viewer) مفعّلة في `.claude/settings.json`. إضافات الشركات التانية (حوالي 106) مش مفعّلة؛ ركّب اللي محتاجه منها بـ `/plugin install <الاسم>@knowledge-work-plugins`.
