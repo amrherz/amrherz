@@ -17,6 +17,12 @@
         "source": "github",
         "repo": "anthropics/skills"
       }
+    },
+    "amrherz": {
+      "source": {
+        "source": "github",
+        "repo": "amrherz/amrherz"
+      }
     }
   },
   "enabledPlugins": {
@@ -73,6 +79,9 @@
     "session-report@claude-plugins-official": true,
     "skill-creator@claude-plugins-official": true,
     "swift-lsp@claude-plugins-official": true,
-    "typescript-lsp@claude-plugins-official": true
+    "typescript-lsp@claude-plugins-official": true,
+    "blast-radius@amrherz": true,
+    "replay-theater@amrherz": true,
+    "token-weather@amrherz": true
   }
 }
