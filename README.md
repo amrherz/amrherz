@@ -15,3 +15,8 @@
 
 > ملاحظة: بعضها يحتاج Claude Code أو مفتاح Claude API (استخدام مدفوع).
 > النسخ دي ثابتة ومش بتتحدث لوحدها؛ لأحدث نسخة ارجع للمستودع الأصلي.
+
+## التركيب في Claude Code
+
+- **Skills:** 18 مهارة من `anthropics/skills` منسوخة في `.claude/skills/`، وClaude Code بيحمّلها لوحده في أي جلسة على المستودع ده (ماعدا `discernment-nudge`، لأنها بتضيف أسئلة في آخر كل رد).
+- **Plugins:** `.claude/settings.json` بيسجّل 3 متاجر إضافات: `claude-plugins-official` و`knowledge-work-plugins` و`anthropic-agent-skills`. لتركيب إضافة: `/plugin install <اسم-الإضافة>@<اسم-المتجر>`.
