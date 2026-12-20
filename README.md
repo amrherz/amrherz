@@ -18,7 +18,8 @@
 
 ## التركيب في Claude Code
 
-- **Skills:** كل الـ 19 مهارة من `anthropics/skills` منسوخة في `.claude/skills/`، وClaude Code بيحمّلها لوحده في أي جلسة على المستودع ده.
+- **Skills:** كل الـ 19 مهارة من `anthropics/skills`، ومعاهم `launch-your-agent` و`wrap-up` من `anthropics/launch-your-agent`، منسوخين في `.claude/skills/` (21 مهارة)، وClaude Code بيحمّلهم لوحده في أي جلسة على المستودع ده.
 - **Plugins:** `.claude/settings.json` بيسجّل 3 متاجر إضافات: `claude-plugins-official` و`knowledge-work-plugins` و`anthropic-agent-skills`. لتركيب إضافة: `/plugin install <اسم-الإضافة>@<اسم-المتجر>`.
 - **knowledge-work-plugins مفعّلة:** الـ 17 إضافة اللي Anthropic عاملاها (productivity، enterprise-search، cowork-plugin-management، sales، finance، data، legal، marketing، customer-support، product-management، bio-research، engineering، human-resources، design، operations، small-business، pdf-viewer) مفعّلة في `.claude/settings.json`. إضافات الشركات التانية (حوالي 106) مش مفعّلة؛ ركّب اللي محتاجه منها بـ `/plugin install <الاسم>@knowledge-work-plugins`.
 - **claude-plugins-official مفعّلة:** 37 إضافة من اللي Anthropic عاملاها (مجلد `plugins/`)، زي code-review وfeature-dev وcommit-commands وpr-review-toolkit وplugin-dev وmcp-server-dev وsecurity-guidance وأدوات اللغات (LSP). ما اتفعّلش: explanatory-output-style وlearning-output-style (بيغيّروا أسلوب الردود)، وralph-loop (بيعيد نفس المهمة في حلقة)، وtheme-examples (مثال بس)، ولا إضافات الشركات التانية.
+- **launch-your-agent:** شغّله بـ `/launch-your-agent`، وبعد ما تخلص `/wrap-up`. محتاج مفتاح Claude API. الـ `.gitignore` بيمنع رفع ملفات `.env` ومجلد `my-agent/` عشان المفتاح ما يتنشرش.
